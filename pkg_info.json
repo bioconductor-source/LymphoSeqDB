@@ -1,0 +1,8 @@
+{
+  "filename": "LymphoSeqDB_0.99.2.tar.gz",
+  "maintainer": "David Coffey <dcoffey@fredhutch.org>",
+  "package": "LymphoSeqDB",
+  "source_ver": "src/contrib/LymphoSeqDB_0.99.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/LymphoSeqDB_0.99.2.tar.gz",
+  "version": "0.99.2"
+}
